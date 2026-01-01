@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code - Grand Palace Hotel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container qr-page">
+        <div class="page-content">
+            <div class="text-center qr-header">
+                <div class="icon-circle">
+                    <svg class="icon-chef" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 13.87A4 4 0 0 1 7.41 6a5.11 5.11 0 0 1 1.05-1.54 5 5 0 0 1 7.08 0A5.11 5.11 0 0 1 16.59 6 4 4 0 0 1 18 13.87V21H6Z"/>
+                        <line x1="6" y1="17" x2="18" y2="17"/>
+                    </svg>
+                </div>
+                <h1 class="title">Grand Palace Hotel</h1>
+                <p class="subtitle">Table Ordering QR Code</p>
+            </div>
+
+            <div class="qr-container">
+                <div class="qr-card">
+                    <h2 class="qr-title">Scan to Order</h2>
+                    <p class="qr-subtitle">Point your camera at the QR code to start ordering</p>
+
+                    <div class="qr-image-wrapper">
+                        <img id="qrImage" src="/placeholder.svg" alt="Order QR Code" class="qr-image">
+                    </div>
+
+                    <div class="qr-url">
+                        <code id="orderUrl"></code>
+                    </div>
+
+                    <div class="button-group center no-print">
+                        <button class="btn btn-primary" onclick="downloadQR()">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                <polyline points="7 10 12 15 17 10"/>
+                                <line x1="12" y1="15" x2="12" y2="3"/>
+                            </svg>
+                            Download QR Code
+                        </button>
+                        <button class="btn btn-outline" onclick="window.print()">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 6 2 18 2 18 9"/>
+                                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+                                <rect x="6" y="14" width="12" height="8"/>
+                            </svg>
+                            Print QR Code
+                        </button>
+                    </div>
+                </div>
+
+                <div class="instructions-card no-print">
+                    <h3 class="instructions-title">How to Use:</h3>
+                    <ol class="instructions-list">
+                        <li>Download or print this QR code</li>
+                        <li>Place it on dining tables in your restaurant</li>
+                        <li>Customers scan with their phone camera</li>
+                        <li>They can browse menu and place orders directly</li>
+                        <li>Orders appear with table numbers for easy service</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="qr.js"></script>
+</body>
+</html>

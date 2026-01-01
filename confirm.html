@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirm Order - Grand Palace Hotel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="page-content">
+            <div class="text-center">
+                <h1 class="title">Confirm Your Order</h1>
+                <p class="subtitle">Review and modify your order before confirming</p>
+            </div>
+
+            <div id="cartContent">
+                <div class="empty-cart">
+                    <p class="empty-message">Your cart is empty</p>
+                    <a href="category.html" class="btn btn-primary">Start Ordering</a>
+                </div>
+            </div>
+
+            <div class="button-group space-between" id="actionButtons" style="display: none;">
+                <a href="#" class="btn btn-outline btn-large" id="backToMenuBtn">Back to Menu</a>
+                <button class="btn btn-primary btn-large" onclick="confirmOrder()">Confirm Order</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="confirm.js"></script>
+</body>
+</html>
